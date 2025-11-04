@@ -1,2 +1,2 @@
-from KBQAA import chat_doc
+from backend.KBQAA import chat_doc
 
